@@ -11,7 +11,7 @@ I'm passionate about coding, learning, and sharing—always exploring new techno
 
 - Amateur 6D GO player ⚫⚪
 - Top 600 GO Players in Taiwan (Hall of Fame Rankings)
-
+- A 8D player (ID: 風亭小蘇) in 野狐圍棋.
 
 ## 🌱 Currently Learning
 
