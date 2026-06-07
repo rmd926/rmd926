@@ -1,4 +1,4 @@
-# Hi there 👋, I'm Barry Su (蘇柏叡)
+# Hi, I'm Barry Su
 
 Welcome to my GitHub profile!  
 I'm passionate about coding, learning, and sharing—always exploring new technologies and challenges.
@@ -18,10 +18,8 @@ I'm passionate about coding, learning, and sharing—always exploring new techno
 - Advanced DSA skills
 - Medical Image Processing
 
-## 🤝 Let's Connect
+## 🧑‍💻 My Experience with CPE/GPE
 
-Feel free to explore my repositories or reach out for collaboration!
+After several months of preparation, I successfully passed the GPE. I have organized my practice records, useful learning resources, solved problems, and personal experiences in the following repository. I hope these notes can help other students who are also preparing for CPE/GPE.
 
----
-
-> “Code, learn, and grow!”
+* [GPE Practice](https://github.com/rmd926/GPE-Practice)
