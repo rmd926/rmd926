@@ -5,12 +5,11 @@ I'm passionate about coding, learning, and sharing—always exploring new techno
 
 ## 🛠️ Skills & Tools
 
-- Python | PyTorch | Computer Vision
+- Python | PyTorch | Computer Vision | Medical Image Processing
 
 ## 📚 Other Interests
 
 - Amateur 6D GO player ⚫⚪
-- Top 600 GO Players in Taiwan (Hall of Fame Rankings)
 - A 9D player in 野狐圍棋.
 
 ## 🌱 Currently Learning
